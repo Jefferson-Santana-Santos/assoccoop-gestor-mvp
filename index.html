@@ -12,7 +12,10 @@
       --primary-hover: #144718;
       --text: #162219;
       --muted: #4b5d50;
-      --border: #c7d6cb;
+      --border: #b8cbbd;
+      --btn-sec-bg: #eef5ef;
+      --btn-sec-text: #162219;
+      --btn-sec-border: #1b5e20;
       --danger-bg: #fdecea;
       --danger-text: #9b1c1c;
       --ok-bg: #e8f5e9;
@@ -27,6 +30,9 @@
       --text: #ffffff;
       --muted: #f0f0f0;
       --border: #ffffff;
+      --btn-sec-bg: #ffd600;
+      --btn-sec-text: #000000;
+      --btn-sec-border: #ffffff;
       --danger-bg: #3b0000;
       --danger-text: #ff8a80;
       --ok-bg: #003300;
@@ -44,7 +50,7 @@
 
     header {
       background: var(--primary);
-      color: body.high-contrast ? #000 : #fff;
+      color: #ffffff;
       padding: 14px 24px;
       display: flex;
       flex-wrap: wrap;
@@ -69,11 +75,26 @@
       min-width: 48px;
       padding: 10px 16px;
       border-radius: 8px;
-      border: 2px solid transparent;
+      border: 2px solid var(--primary);
       background: var(--primary);
       color: #ffffff;
       font-weight: bold;
       cursor: pointer;
+    }
+
+    button:hover { background: var(--primary-hover); }
+
+    button.secondary {
+      background: var(--btn-sec-bg);
+      color: var(--btn-sec-text);
+      border: 2px solid var(--btn-sec-border);
+      min-height: 48px;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+    }
+
+    button.secondary:hover {
+      filter: brightness(0.95);
     }
 
     body.high-contrast button {
@@ -82,18 +103,12 @@
       border-color: #ffffff;
     }
 
-    button:hover { background: var(--primary-hover); }
     body.high-contrast button:hover { background: #ffe44d; }
 
-    button.secondary {
-      background: transparent;
-      border-color: currentColor;
-    }
-
     header button {
-      background: rgba(255,255,255,0.18);
-      color: #fff;
-      border-color: rgba(255,255,255,0.5);
+      background: rgba(255,255,255,0.2);
+      color: #ffffff;
+      border-color: #ffffff;
     }
 
     body.high-contrast header button {
